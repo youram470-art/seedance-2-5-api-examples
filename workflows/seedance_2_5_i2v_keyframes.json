@@ -1,0 +1,12 @@
+{
+  "model": "seedance-2.5-pro",
+  "mode": "first_last_frame",
+  "image_url": "https://cdn.example.com/start-frame.png",
+  "end_image_url": "https://cdn.example.com/end-frame.png",
+  "duration": 10,
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "generate_audio": true,
+  "watermark": false,
+  "planner_url": "https://seeddance2.app/seedance-2-5-image-to-video"
+}
